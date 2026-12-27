@@ -3,270 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
     <link rel="shortcut icon" href="img/logo.ico" type="image/x-icon">
     <link rel="stylesheet" href="css/home.css">
-    <title>Sorriso Prime - Clínica Odontológica</title>
+    <title>Clínica Sorriso Prime</title>
 </head>
 <body>
-    <!-- HEADER -->
     <header>
-        <div class="h-esq">
-            <p>
-                <img src="img/logo.png" alt="Logo" class="logo"> Sorriso Prime
-            </p>
+        <div id="he-esquerdo">
+            <img src="img/logo.png" alt="Logo">
+            <p>SORRISO PRIME</p>
         </div>
+        <div id="he-centro">
+            <ul>
+                <li><a href="#">Início</a></li>
 
-        <span class="material-symbols-outlined" id="btn-menu">
-            menu
-        </span>
+                <li class="dropdown">
+                    <a href="#" id="drop-servi">Serviços <i class="fa-solid fa-angle-down"></i></a>
 
-        <nav class="h-cent" id="nav-menu">
-            <p>
-                <a href="index.html" target="_self">Ínicio</a>
-                <a href="pages/convenios.html" target="_self">Convênios</a>
-                <a href="pages/depoimentos.html" target="_self">Depoimentos</a>
-                <a href="pages/duvidas_frequentes.html" target="_self">Dúvidas Frequentes</a>
+                    <div class="drop-menu">
+                        <a href="#">Ortodontia</a>
+                        <a href="#">Endodontia</a>
+                        <a href="#">Implantes Dentários</a>
+                        <a href="#">Clareamento Dental</a>
+                        <a href="#">Odontopediatria</a>
+                        <a href="#">Próteses Dentárias</a>
+                    </div>
+                </li>
 
-                <a href="" class="btn-whatsapp">WHATSAPP</a>
-            </p>
-        </nav>
-
-        <div class="h-dir">
-            <a href="">WHATSAPP</a>
+                <li><a href="#">Convênios</a></li>
+                <li><a href="#">Depoimentos</a></li>
+                <li><a href="#">Dúvidas Frequentes</a></li>
+            </ul>
+        </div>
+        <div id="he-direito">
+            <a href="#"><i class="fa-brands fa-whatsapp"></i> Agendar Consulta</a>
         </div>
     </header>
 
-    <main> 
-        <!-- HERO -->
-        <section class="secao banner">
-            <div class="hero">
-                <p>Atendimento odontológico completo para toda a família</p>
-                <h1>Cuidando do seu sorriso</h1>
-                <a href="">Agendar atendimento</a>
-            </div>
-        </section>
-
-        <!-- SEÇÃO 1 / QUEM SOMOS NÓS? -->
-        <section class="secao somos-nos">
-            <div class="sn-grupo-1">
-                <div class="sn-info">
-                    <h2>Quem somos nós?</h2>
-                    <p>Na Clínica Odontológica Sorriso Prime, oferecemos cuidados odontológicos integrados e personalizados. Nossa equipe é capacitada para proporcionar tratamentos eficientes em um ambiente acolhedor e moderno. Buscamos sempre a excelência e o bem-estar de nossos pacientes, garantindo conforto e segurança em cada atendimento.</p>
-                </div>
-                
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/2RjEFmGorQE?si=ag4QR7v0bODferz4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                
-            </div>
-
-            <!-- BOXES INFORMATIVOS -->
-            <div class="sn-grupo-2">
-                <div class="sn-box">
-                    <img src="img/home/textura.png">
-                    <h3>HORÁRIOS</h3>
-                    <p>Seg-Sexta às 08h - 18h</p>
-                    <p>Sábado às 08h - 13h</p>
-                </div>
-                <div class="sn-box">
-                    <img src="img/home/textura.png">
-                    <h3>CONTATOS</h3>
-                    <p>71 9999-0000 / 71 8888-9999</p>
-                    <p>clinicasorrisoprime@12.com</p>
-                </div>
-                <div class="sn-box">
-                    <img src="img/home/textura.png">
-                    <h3>ENDEREÇO</h3>
-                    <p>Edf. Tomás Gonzaga, 2 andar, 203 - Centro, Salvador, Bahia</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- SEÇÃO 2 / NOSSOS SERVIÇOS -->
-        <section class="secao nossos-servicos">
-            <h2>Nossos serviços</h2>
-
-            <!-- SERVIÇOS -->
-            <div class="ns-boxers">
-                <div class="ns-box">
-                    <img src="img/home/Ortodontia.png" alt="Ortodontia">
-                    <h3>Ortodontia</h3>
-                    <p>Alinhamento dentes e correção da mordida com aparelhos modernos</p>
-                    <a href="">Ver Mais</a>
-                </div>
-
-                <div class="ns-box">
-                    <img src="img/home/Implantes.png" alt="Implantes Dentários">
-                    <h3>Implantes Dentários</h3>
-                    <p>Recuperação da função mastigatória e estética do sorriso com segurança.</p>
-                    <a href="">Ver Mais</a>
-                </div>
-
-                <div class="ns-box">
-                    <img src="img/home/Clareamento.png" alt="Clareamento Dental">
-                    <h3>Clareamento Dental</h3>
-                    <p>Procedimentos rápidos e seguros para um sorriso mais claro e radiante.</p>
-                    <a href="">Ver Mais</a>
-                </div>
-
-                <div class="ns-box">
-                    <img src="img/home/Próteses.png" alt="Próteses Dentárias">
-                    <h3>Próteses Dentárias</h3>
-                    <p>Soluções sob medida para restaurar a estética e funcionalidade bucal.</p>
-                    <a href="">Ver Mais</a>
-                </div>
-
-                <div class="ns-box">
-                    <img src="img/home/Endodontia.png" alt="Endodontia">
-                    <h3>Endodontia (Canal)</h3>
-                    <p>Tratamentos precisos para salvar dentes danificados e aliviar dores.</p>
-                    <a href="">Ver Mais</a>
-                </div>
-
-                <div class="ns-box">
-                    <img src="img/home/Odontopediatria.png" alt="Odontopediatria">
-                    <h3>Odontopediatria</h3>
-                    <p>Cuidado especializado para garantir a saúde bucal das crianças.</p>
-                    <a href="">Ver Mais</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- SEÇÃO 3 / NOSSOS ESPECIALISTAS -->
-        <section class="secao nossos-especialistas">
-            <div class="ne-info">
-                <h2>Nossos especialistas</h2>
-                <p>Faça uma consulta com os nossos especialistas</p>
-                <a href="">Agendar Consulta</a>
-
-                <!-- ESPECIALISTAS -->
-                <div class="ne-boxers">
-                    <div class="ne-box">
-                        <img src="img/home/textura.png" alt="textura" class="textura-ne">
-                        <img src="img/home/Prof_Ortodontista.png" alt="Dr. Carlos Silva" class="img-prof-ne">
-                        <h3>Dr. Carlos Silva</h3>
-                        <p>Ortodontista</p>
-                    </div>
-
-                    <div class="ne-box">
-                        <img src="img/home/textura.png" alt="textura" class="textura-ne">
-                        <img src="img/home/Prof_Implantodontista.png" alt="Dra. Ana Souza" class="img-prof-ne">
-                        <h3>Dra. Ana Souza</h3>
-                        <p>Implantodontista</p>
-                    </div>
-
-                    <div class="ne-box">
-                        <img src="img/home/textura.png" alt="textura" class="textura-ne">
-                        <img src="img/home/Prof_ClínicoGeral.png" alt="Dr. Mateo Lima" class="img-prof-ne">
-                        <h3>Dr. Mateo Lima</h3>
-                        <p>Clínico Geral</p>
-                    </div>
-
-                    <div class="ne-box">
-                        <img src="img/home/textura.png" alt="textura" class="textura-ne">
-                        <img src="img/home/Prof_Odontopediatra.png" alt="Dra. Camila Oliveira" class="img-prof-ne">
-                        <h3>Dra. Camila Oliveira</h3>
-                        <p>Odontopediatra</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SEÇÃO 4 / AVALIAÇÕES DOS USUÁRIOS -->
-        <section class="secao avaliacoes">
-            <div class="ava-info">
-                <h2>Avaliações dos usuários</h2>
-                <p>O que os clientes pensam da Clínica Odontológica Sorriso Prime</p>
-
-                <img src="img/home/media-avaliacoes.png" alt="Média de Avaliações">
-
-                <!-- AVALIAÇÕES -->
-                <div class="ava-boxers">
-                    <div class="ava-box">
-                        <p class="ava-nick"><img src="img/home/usuario.png" alt="Usuário" class="ava-user"> Gabriel Souza <img src="img/home/4-estrelas.png" alt="Avaliação" class="ava-stars"></p>
-                        <p class="ava-feedback">Gostei bastante do atendimento. Tudo foi feito com cuidado e dentro do esperado.</p>
-                    </div>
-
-                    <div class="ava-box">
-                        <p class="ava-nick"><img src="img/home/usuario.png" alt="Usuário" class="ava-user"> Matheus Santos <img src="img/home/5-estrelas.png" alt="Avaliação" class="ava-stars"></p>
-                        <p class="ava-feedback">Excelente experiência! Fui muito bem atendido e fiquei satisfeito com o resultado.</p>
-                    </div>
-
-                    <div class="ava-box">
-                        <p class="ava-nick"><img src="img/home/usuario.png" alt="Usuário" class="ava-user"> Vitória Silva <img src="img/home/5-estrelas.png" alt="Avaliação" class="ava-stars"></p>
-                        <p class="ava-feedback">Ótimo serviço, atendimento rápido e muito profissional. Recomendo!</p>
-                    </div>
-
-                    <div class="ava-box">
-                        <p class="ava-nick"><img src="img/home/usuario.png" alt="Usuário" class="ava-user"> Ana Clara <img src="img/home/4,5-estrelas.png" alt="Avaliação" class="ava-stars"></p>
-                        <p class="ava-feedback">Gostei muito do resultado. O atendimento foi excelente, só achei que poderia ser um pouco mais rápido.</p>
-                    </div>
-
-                    <div class="ava-box">
-                        <p class="ava-nick"><img src="img/home/usuario.png" alt="Usuário" class="ava-user"> Amanda Ferreira <img src="img/home/4,5-estrelas.png" alt="Avaliação" class="ava-stars"></p>
-                        <p class="ava-feedback">Profissionais atenciosos e serviço de qualidade. Com certeza voltaria.</p>
-                    </div>
-
-                    <div class="ava-box">
-                        <p class="ava-nick"><img src="img/home/usuario.png" alt="Usuário" class="ava-user"> Thiago Ribeiro <img src="img/home/5-estrelas.png" alt="Avaliação" class="ava-stars"></p>
-                        <p class="ava-feedback">Superou minhas expectativas! Atendimento impecável e resultado excelente.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SEÇÃO 5 / CONTATO -->
-        <section class="secao contato">
-            <div class="cont-info">
-                <h2>Contato</h2>
-                <p>Encontre a Sorriso Prime perto de você!</p>
-                <a href="" class="link">Entre em Contato</a>
-
-                <div class="redes-sociais">
-                    <img class="rede-social" src="img/home/instagram.png" alt="Instagram">
-                    <img class="rede-social" src="img/home/facebook.png" alt="Facebook">
-                    <img class="rede-social" src="img/home/youtube.png" alt="Youtube">
-                </div>
-
-                <!-- BOXES INFORMATIVOS -->
-                <div class="cont-boxers">
-                    <div class="cont-box">
-                        <img src="img/home/textura.png" alt="textura">
-                        <p> 71 9999-0000</p>
-                        <p> 71 8888-9999</p>
-                    </div>
-
-                    <div class="cont-box">
-                        <img src="img/home/textura.png" alt="textura">
-                        <p>Edf. Tomás Gonzaga, 2 andar, 203 - Centro, Salvador, Bahia</p>
-                    </div>
-
-                    <div class="cont-box">
-                        <img src="img/home/textura.png" alt="textura">
-                        <p>clinicasorrisoprime@12.com</p>
-                    </div>
-                </div>
-
-                <!-- LOCALIZAÇÃO -->
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7775.613069745739!2d-38.51836804999999!3d-12.98422255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71604eeee287155%3A0x9b23c57298f09bfd!2sCentro%2C%20Salvador%20-%20BA%2C%2040301-110!5e0!3m2!1spt-BR!2sbr!4v1788809390453!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </div>
-        </section>
-    </main>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const btnMenu = document.getElementById('btn-menu');
-            const navMenu = document.getElementById('nav-menu');
-
-            if (btnMenu && navMenu) {
-                btnMenu.addEventListener('click', () => {
-                    navMenu.classList.toggle('active');
-                });
-            } else {
-                console.error("Elemento #btn-menu ou #nav-menu não encontrado no HTML.");
-            }
-        });
-    </script>
+    <script src="https://kit.fontawesome.com/e70338b9bd.js" crossorigin="anonymous"></script>
 </body>
-<footer>
-    <p>Site feito por <a href="https://instagram.com/misaelcunha.dev" target="_blank">Misael Cunha</a></p>
-</footer>
 </html>

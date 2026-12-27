@@ -1,13 +1,14 @@
 /* CONFIGURAÇÕES GERAIS */
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 :root {
-    --fonte: 'Roboto';
+    --fonte: 'Poppins';
+    --fonte2: 'Lato';
 
-    --cor1: #2596BE;
-    --cor2: #24BF94;
+    --cor1: #57B0D3;
+    --cor2: #385D6A;
     --cor3: #BF9724;
     --cor4: #BF7424;
     --cor5: #385D6A;
@@ -24,633 +25,103 @@
     transition: 0.2s linear;
 }
 
-.secao {
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-main {
-    max-width: 1200px;
-    margin: 0 auto;
-    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2); /* Sombra única para todo o bloco */
-    background-color: #fff;
-    overflow: hidden;
-}
-
-/* SEÇÃO 1 - HEADER DA PÁGINA */
 header {
-    background-color: #fff;
-    justify-content: space-between;
-    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    height: 80px;
+    width: 100%;
+    background-color: white;
     display: flex;
-    position: relative;
-}
-
-header > .h-esq {
-    margin-left: 25px;
-}
-
-header > .h-esq > p {
-    align-items: center;
-    justify-content: center;
-    display: flex;
-    gap: 8px;
-
-    color: var(--cor1);
-    font-size: 1.4em;
-    font-weight: bold;
-}
-
-header > .h-esq > p > img {
-    max-width: 70px;
-}
-
-
-header > .h-cent > p > a {
-    margin: 0 5px 0 5px;
-    color: var(--cor1);
-}
-
-header > .h-cent > p > a:hover {
-    font-weight: bold;
-    color: var(--cor2);
-    border-bottom: 3px solid var(--cor2);
-}
-
-header > .h-dir {
-    margin-right: 25px;
-}
-
-header > .h-dir > a {
-    border-radius: 5px;
-    padding: 10px;
-
-    background-color: var(--cor1);
-    color: #ffffff;
-    font-weight: bold;
-} 
-
-header > .h-dir > a:hover {
-    background-color: var(--cor5);
-}
-
-/* Esconde o ícone de hambúrguer por padrão em telas grandes */
-#btn-menu {
-    display: none;
-    cursor: pointer;
-    font-size: 2rem;
-    color: var(--cor1);
-    margin-right: 25px;
-}
-
-nav.h-cent .btn-whatsapp {
-    display: none;
-}
-
-/* SEÇÃO 2 - HERO DA PÁGINA */
-
-.banner {
-    background-image: url('../img/home/banner-home.png');
-    background-position: top;
-    background-repeat: no-repeat;
-    background-size: contain 10px;
-    background-attachment: fixed;
-    height: 30vh;
-
-    padding-top: 7%;
-    padding-left: 5%;
-}
-
-.banner > .hero > p {
-    font-size: 1.3em;
-    font-weight: bold;
-    color: var(--cor5);
-}
-
-.banner > .hero > h1 {
-    margin-top: 10px;
-    margin-bottom: 20px;
-    max-width: 600px;
-    font-size: 2.2em;
-    color: var(--cor1);
-}
-
-.banner > .hero > a {
-    border-radius: 5px;
-    padding: 10px;
-
-    background-color: var(--cor1);
-    color: #ffffff;
-    font-weight: bold;
-}
-
-.banner > .hero > a:hover {
-    background-color: var(--cor5);
-}
-
-/* SEÇÃO 3 - QUEM SOMOS NÓS DA PÁGINA */
-.somos-nos {
-    background-color: #e7e7e7;
-    padding-bottom: 30px;
-    border-bottom: 2px solid var(--cor9);
-}
-
-.somos-nos > .sn-grupo-1 {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.somos-nos > .sn-grupo-1 > .sn-info {
-    margin-top: 30px;
-    margin-left: 10px;
-}
-
-.somos-nos > .sn-grupo-1 > .sn-info > h2 {
-    font-size: 2em;
-    color: var(--cor1);
-    margin-bottom: 20px;
-}
-
-.somos-nos > .sn-grupo-1 > .sn-info > p {
-    font-size: 1.2em;
-    max-width: 400px;
-}
-
-.somos-nos > .sn-grupo-1 > iframe {
-    display: block;
-    max-width: 500px;
-    max-height: 500px;
-    margin-left: 50px;
-    margin-right: 10px;
-    margin-top: 30px;
-}
-
-.somos-nos > .sn-grupo-2 {
-    margin-top: 20px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+    box-shadow: 0 0 15px 5px #00000031;
+}
+
+header > div#he-esquerdo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
     gap: 5px;
 }
 
-.somos-nos > .sn-grupo-2 > .sn-box {
-    width: 300px;
-    height: 185px;
-    border: 2px solid var(--cor1);
-    background-color: #ffffff;
-
-    text-align: center;
-    border-radius: 20px;
+header > div#he-esquerdo > img {
+    max-height: 45px;
 }
 
-.somos-nos > .sn-grupo-2 > .sn-box > img {
-    width: 100%;
-    height: 100px;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
-}
-
-.somos-nos > .sn-grupo-2 > .sn-box > h3 {
-    font-size: 1.2em;
+header > div#he-esquerdo > p {
+    font-weight: bold;
     color: var(--cor1);
+    font-size: 1em;
 }
 
-.somos-nos > .sn-grupo-2 > .sn-box > p {
-    font-size: 1.1em;
-    margin-top: 5px;
-}
-
-/* SEÇÃO 4 - NOSSOS SERVIÇOS DA PÁGINA */
-.nossos-servicos {
-    padding-top: 30px;
-    padding-left: 30px;
-    padding-bottom: 30px;
-
-    border-bottom: 2px solid var(--cor9);
-}
-
-.nossos-servicos > h2 {
-    font-size: 2em;
-    color: var(--cor1);
-
-    margin-bottom: 30px;
-}
-
-.nossos-servicos  .ns-boxers {
+header > div#he-centro > ul {
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: row;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.nossos-servicos > .ns-boxers > .ns-box {
-    flex-shrink: 0;
-    border: 3px solid var(--cor1);
-    border-radius: 23px;
-    width: 300px;
-    height: 350px;
-
-    text-align: center;
-}
-
-.nossos-servicos > .ns-boxers > .ns-box > img {
-    width: 100%;
-    height: 55%;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
-}
-
-.nossos-servicos > .ns-boxers > .ns-box > h3 {
-    font-size: 1.7em;
-    color: var(--cor1);
-}
-
-.nossos-servicos > .ns-boxers > .ns-box > p {
-    font-size: 1.1em;
-    width: 90%;
-    margin: 0 auto;
-}
-
-.nossos-servicos > .ns-boxers > .ns-box > a {
-    background-color: var(--cor1);
-    color: #ffffff;
-    font-weight: bold;
-
-    display: inline-block;
-    border-radius: 5px;
-
-    padding: 10px 30%;
-    margin-top: 10px;
-}
-
-.nossos-servicos > .ns-boxers > .ns-box > a:hover {
-    background-color: var(--cor5);
-}
-
-/* SEÇÃO 5 - NOSSOS ESPECIALISTAS DA PÁGINA */
-.nossos-especialistas {
-    padding-top: 30px;
-    padding-left: 30px;
-    padding-bottom: 30px;
-
-    border-bottom: 2px solid var(--cor9);
-    background-color: #e7e7e7;
-}
-
-.nossos-especialistas > .ne-info > h2 {
-    font-size: 2em;
-    color: var(--cor1);
-
-    margin-bottom: 10px;
-}
-
-.nossos-especialistas > .ne-info > p {
-    font-size: 1.2em;
-}
-
-.nossos-especialistas > .ne-info > a {
-    background-color: var(--cor1);
-    color: #ffffff;
-    font-weight: bold;
-
-    display: inline-block;
-    border-radius: 5px;
-
-    padding: 10px 30px;
-    margin-top: 10px;
-    margin-bottom: 20px;
-}
-
-.nossos-especialistas > .ne-info > a:hover {
-    background-color: var(--cor5);
-}
-
-.nossos-especialistas > .ne-info > .ne-boxers {
-    display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 10px;
+    gap: 15px;
 }
 
-.nossos-especialistas > .ne-info > .ne-boxers > .ne-box {
-    flex-shrink: 0;
-    border: 3px solid var(--cor1);
-    width: 200px;
-    height: 430px;
-
-    text-align: center;
-    background-color: #ffffff;
+header > div#he-centro > ul {
+    list-style-type: none;
 }
 
-.nossos-especialistas > .ne-info > .ne-boxers > .ne-box > .textura-ne {
-    width: 100%;
-    height: 70px;
-    margin-bottom: 0;
-
-    border-bottom: 3px solid var(--cor1);
-}
-
-.nossos-especialistas > .ne-info > .ne-boxers > .ne-box > .img-prof-ne {
-    margin-top: 0;
-    width: 100%;
-    height: 70%;
-}
-
-.nossos-especialistas > .ne-info > .ne-boxers > .ne-box > h3 {
+header > div#he-centro > ul > li > a:hover {
     color: var(--cor1);
-    font-size: 1.3em;
 }
 
-.nossos-especialistas > .ne-info > .ne-boxers > .ne-box > p {
-    font-size: 1.2em;
-}
-
-/* SEÇÃO 6 - AVALIAÇÕES DOS USUÁRIOS DA PÁGINA */
-.avaliacoes {
-    padding-top: 30px;
-    padding-left: 30px;
-    padding-bottom: 30px;
-
-    border-bottom: 2px solid var(--cor9);
-}
-
-.avaliacoes > .ava-info > h2 {
-    font-size: 2em;
-    color: var(--cor1);
-
-    margin-bottom: 10px;
-}
-
-.avaliacoes > .ava-info > p {
-    font-size: 1.2em;
-}
-
-.avaliacoes > .ava-info > img {
-    max-width: 400px;
-    margin: 0 auto;
-    display: block;
-    margin-bottom: 40px;
-}
-
-.avaliacoes > .ava-info > .ava-boxers {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.avaliacoes > .ava-info > .ava-boxers .ava-box {
-    flex-shrink: 0;
-    border: 3px solid var(--cor1);
-    max-width: 300px;
-    height: 180px;
-    position: relative;
-    background-color: #ffffff;
-
-}
-
-.avaliacoes > .ava-info > .ava-boxers .ava-box > .ava-nick {
-    font-weight: bold;
-    font-size: 1.2em;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.avaliacoes > .ava-info > .ava-boxers .ava-box > .ava-nick > .ava-user {
-    width: 40px;
-    height: 40px;
-    margin-right: 20px;
-    margin-left: 5px;
-}
-
-.avaliacoes > .ava-info > .ava-boxers .ava-box > .ava-nick > .ava-stars {
-    width: 120px;
-    height: 70px;
-    margin-left: 20px;
-    margin-right: 5px;
-}
-
-.avaliacoes > .ava-info > .ava-boxers .ava-box > .ava-feedback {
-    text-align: left;
-    margin: 10px;
-
-    font-size: 1.2em;
-    width: 90%;
-}
-
-/* SEÇÃO 7 - CONTATO DA PÁGINA */
-.contato {
-    padding-top: 30px;
-    padding-left: 30px;
-    padding-bottom: 30px;
-
-    border-bottom: 2px solid var(--cor9);
-    background-color: #e7e7e7;
-
-    text-align: center;
-}
-
-.contato > .cont-info > h2 {
-    font-size: 2em;
-    color: var(--cor1);
-
-    margin-bottom: 10px;
-}
-
-.contato > .cont-info > p {
-    font-size: 1.2em;
-}
-
-.contato > .cont-info > .link {
-    background-color: var(--cor1);
-    color: #ffffff;
-    font-weight: bold;
-
-    display: inline-block;
-    border-radius: 5px;
-
-    padding: 10px 20px;
-    margin-top: 10px;
-    margin-bottom: 20px;
-}
-
-.contato > .cont-info > .link:hover {
-    background-color: var(--cor5);
-}
-
-.contato > .cont-info > .redes-sociais > .rede-social {
-    width: 40px;
-    margin: 0 10px;
+header > div#he-centro > ul > li > a {
+    color: var(--cor2);
+    font-weight: 500;
     cursor: pointer;
 }
 
-.contato > .cont-info > .cont-boxers {
-    margin-top: 20px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
+li.dropdown {
+    position: relative; 
 }
 
-.contato > .cont-info > .cont-boxers > .cont-box {
-    width: 300px;
-    height: 185px;
-    border: 2px solid var(--cor1);
-    background-color: #ffffff;
-
-    text-align: center;
+div.drop-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    min-width: 200px;
+    border-bottom: 2px solid var(--cor1);
+    box-shadow: 0 4px 10px #00000020;
 }
 
-.contato > .cont-info > .cont-boxers > .cont-box > img {
-    width: 100%;
-    height: 100px;
+div.drop-menu > a {
+    display: block; 
+    text-align: left;
+    background-color: white;
+    color: var(--cor2);
+    font-weight: 500;
+    padding: 8px 15px;
 }
 
-.contato > .cont-info > .cont-boxers > .cont-box > p {
-    font-size: 1.2em;
-    margin-top: 10px;
+div.drop-menu > a:hover {
+    color: white;
+    background-color: var(--cor2);
 }
 
-.contato > .cont-info > iframe {
+li.dropdown:hover div.drop-menu {
     display: block;
-    width: 95%;
-    margin: 0 auto;
 }
 
-/* FOOTER DA PÁGINA */
-footer {
-    padding: 3px 0;
-    color: #ffffff;
-    background-color: var(--cor5);
 
-    text-align: center;
+header > div#he-direito > a {
+    color: white;
+    background-color: var(--cor1);
+    font-weight: 600;
+
+    padding: 10px 20px;
+    border-radius: 15px;
 }
 
-footer > p a {
-    text-decoration: none;
-    font-weight: bold;
-    color: #ffffff;
-}
-
-footer > p a:hover {
-    text-decoration: underline;
-}
-
-/* ==================================================================================== */
-/* Configuração para Dispositivos Movéis */
-/* ==================================================================================== */
-@media (max-width: 768px) {
-    /* SEÇÃO 1 - HEADER DA PÁGINA */
-    #btn-menu {
-        display: block; /* Exibe o botão do menu */
-    }
-
-    header > .h-dir {
-        display: none; /* Oculta o botão do WhatsApp do topo para economizar espaço */
-    }
-
-    /* Esconde o menu original e ajusta para exibição vertical */
-    header > .h-cent {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: #ffffff;
-        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-        padding: 20px 0;
-        z-index: 1000;
-    }
-
-    header > .h-cent.active {
-        display: block; /* Mostra o menu quando ativo via JS */
-    }
-
-    header > .h-cent > p {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-    }
-
-    header > .h-cent > p > a {
-        font-size: 1.1em;
-        border-bottom: 1px solid var(--cor1);
-    }
-
-    nav.h-cent .btn-whatsapp {
-        text-align: center;
-        display: inline-block;
-        background-color: var(--cor1);
-        color: #ffffff !important;
-        font-weight: bold;
-        border-radius: 5px;
-        width: 80%;
-        max-width: 250px;
-        padding: 10px 0;
-        margin-top: 5px;
-    }
-
-    nav.h-cent .btn-whatsapp:hover {
-        background-color: var(--cor5);
-    }
-
-    /* SEÇÃO 2 - HERO DA PÁGINA */
-    .banner {
-        height: 40vh;
-    }
-
-    /* SEÇÃO 3 - QUEM SOMOS NÓS DA PÁGINA */
-    .somos-nos > .sn-grupo-1 {
-        flex-direction: column;
-    }
-
-    .somos-nos > .sn-grupo-1 > .sn-info {
-        margin-left: 0;
-    }
-
-    .somos-nos > .sn-grupo-1 > iframe {
-        width: 90%;
-        height: 300px;
-        margin: 0 auto;
-        margin-top: 20px;
-    }
-
-    .somos-nos > .sn-grupo-2 {
-        flex-direction: column;
-    }
-
-    /* SEÇÃO 6 - AVALIAÇÕES DOS USUÁRIOS DA PÁGINA */
-    .avaliacoes > .ava-info > img {
-        max-width: 90%;
-        height: 200px;
-        margin: 0 auto;
-        display: block;
-        margin-bottom: 40px;
-    }
-
-    /* SEÇÃO 7 - CONTATO DA PÁGINA */
-    .contato > .cont-info > .cont-boxers {
-        flex-direction: column;
-    }
-
-    .contato > .cont-info > .cont-boxers > .cont-box {
-        width: 70%;
-    }
-
-    .contato > .cont-info > iframe {
-        margin-left: 0;
-        height: 300px;
-    }
+header > div#he-direito > a:hover {
+    background-color: var(--cor2);
 }
